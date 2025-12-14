@@ -16,9 +16,9 @@ const Contact = () => {
     // REPLACE THESE WITH YOUR ACTUAL EMAILJS KEYS
     // Sign up at https://www.emailjs.com/ (It's free)
     // ---------------------------------------------------------
-    const SERVICE_ID = "service_rrqxapt";
-    const TEMPLATE_ID = "template_98yhp76";
-    const PUBLIC_KEY = "KlivA5kN0oSgvrqcQ";
+    const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
     emailjs
       .sendForm(SERVICE_ID, TEMPLATE_ID, form.current, {
